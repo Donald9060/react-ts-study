@@ -1,0 +1,139 @@
+.demo-scope {
+  line-height: 1.7;
+  font-size: 14px;
+  color: #334155;
+}
+.demo-scope h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 12px;
+}
+.demo-scope h2 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 16px 0 8px;
+}
+.demo-scope h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 12px 0 6px;
+}
+.demo-scope p {
+  margin: 6px 0;
+}
+.demo-scope hr {
+  border: none;
+  border-top: 1px solid #eef2f7;
+  margin: 16px 0;
+}
+.demo-scope a {
+  color: #6366f1;
+  text-decoration: none;
+  font-weight: 500;
+}
+.demo-scope a:hover {
+  text-decoration: underline;
+}
+.demo-scope button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 4px 6px 4px 0;
+  box-shadow: 0 4px 12px -4px rgba(99, 102, 241, 0.6);
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+.demo-scope button:hover {
+  filter: brightness(1.07);
+  box-shadow: 0 6px 16px -4px rgba(99, 102, 241, 0.7);
+}
+.demo-scope button:active {
+  transform: translateY(1px);
+}
+.demo-scope input[type='text'],
+.demo-scope input:not([type]) {
+  padding: 8px 12px;
+  border: 1px solid #d8dee9;
+  border-radius: 9px;
+  font-size: 13px;
+  color: #0f172a;
+  outline: none;
+  margin: 4px 0;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.demo-scope input[type='text']:focus,
+.demo-scope input:not([type]):focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+.demo-scope input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  accent-color: #6366f1;
+  cursor: pointer;
+}
+.demo-scope label {
+  display: inline-block;
+  margin-right: 14px;
+  color: #475569;
+  font-size: 13px;
+}
+.demo-scope ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+.demo-scope li {
+  padding: 8px 12px;
+  background: #f8fafc;
+  border: 1px solid #eef2f7;
+  border-radius: 9px;
+  margin: 6px 0;
+  color: #334155;
+}
+.demo-scope nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+.demo-scope section {
+  margin: 8px 0;
+}
+
+.dark {
+  background-color: #000;
+  color: #fff;
+}
+
+.light {
+  background-color: #fff;
+  color: #0f172a;
+}
+
+.demo-scope section.dark {
+  border-radius: 10px;
+  padding: 16px;
+}
+.demo-scope form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}

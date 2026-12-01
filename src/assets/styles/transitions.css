@@ -1,0 +1,77 @@
+/* 单元素过渡 */
+.my-node-enter,
+.my-node-exit {
+  transition: opacity 3s;
+}
+.my-node-enter {
+  opacity: 1;
+}
+.my-node-exit {
+  opacity: 0;
+}
+
+/* 切换过渡 */
+.fade-enter {
+  animation: fade-in 0.3s both;
+}
+.fade-exit {
+  animation: fade-out 0.3s both;
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0%);
+  }
+}
+@keyframes fade-out {
+  from {
+    opacity: 1;
+    transform: translateX(0%);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+
+/* 列表增删动画：原 TransitionGroup，挂载/退出动画（0.5s 对应原 timeout=500） */
+.item-enter {
+  animation: item-in 0.5s ease-in both;
+}
+.item-exit {
+  animation: item-out 0.5s ease-in both;
+}
+/* 列表增删动画布局（配合 demo-scope 基础样式） */
+.tg-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+}
+.tg-item button {
+  flex-shrink: 0;
+  padding: 5px 14px;
+  font-size: 12px;
+}
+
+@keyframes item-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes item-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
